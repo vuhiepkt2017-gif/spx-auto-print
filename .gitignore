@@ -1,0 +1,21 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# IDE files
+.idea/
+*.iml
+
+# Local configuration & Secrets (DO NOT COMMIT)
+local.properties
+*.jks
+*.keystore
+*.p12
+app/google-services.json
+google-services.json
+
+# Release binaries
+*.aab
+*.apk
